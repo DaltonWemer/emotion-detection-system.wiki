@@ -1,6 +1,6 @@
 # Training the Classification Model
 
-It is already trained, you can use `classify.py` classify a .wav file `emotion_detection_system/recordings/recording.wav`
+It is already trained, you can use `classify.py` classify a .wav file stored in: `emotion_detection_system/recordings/recording.wav`
 
 You can:
 - Tweak the model parameters ( or the whole model ) in `ser.py`.
