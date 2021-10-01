@@ -104,13 +104,4 @@ These two programs than communicate via standart streams.
    from ```electron/gui_example.js``` an ipc.send message is sent to the main.js
    which will then read and output `config.json` values (fast feature to store settings).
 
-# Using the Classification Model as a Developer
 
-It is already trained, you can use `test.py` to test your voice.
-
-You can:
-- Tweak the model parameters ( or the whole model ) in `ser.py`.
-- Add more data to `data` folder in condition that the audio samples are converted to 16000Hz sample rate and mono channel, `convert_wavs.py` does that.
-- Editing the emotions specified in `utils.py` in `AVAILABLE_EMOTIONS` constant.
-
-When you modified anything, you can run `ser.py` to retrain the model.
