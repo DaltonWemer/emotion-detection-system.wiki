@@ -82,7 +82,7 @@ These two programs than communicate via standart streams.
 
 4. A page should spawn looking as follows:
 
-![alt text](../img/currentGUI.png)
+![GUI Screen Shot](https://lh3.google.com/u/0/d/1aJOS5GTjtRKEJ1d3XkvrEDmKE-R_d65q=w2559-h1329-iv1)
 
 1. Press __LAUNCH PROGRAM___ button
 
@@ -103,14 +103,6 @@ These two programs than communicate via standart streams.
 
    from ```electron/gui_example.js``` an ipc.send message is sent to the main.js
    which will then read and output `config.json` values (fast feature to store settings).
-
-
-[![Python 2 Version](https://img.shields.io/badge/Python-2.7.16-green.svg)](https://www.python.org/downloads/)
-[![Python 3 Version](https://img.shields.io/badge/Python-3.9.1-green.svg)](https://www.python.org/download/releases/3.0/)
-[![Electron Version](https://img.shields.io/badge/electron-v11.1.0-green.svg)](https://electron.atom.io)
-[![OSX Version](https://img.shields.io/badge/OS%20X-v11.0.1-green.svg)](https://www.apple.com/lae/macos/big-sur/)
-[![Ubuntu](https://img.shields.io/badge/Ubuntu-v20.0.4-green.svg)](https://ubuntu.com)
-
 
 # Using the Classification Model as a Developer
 
