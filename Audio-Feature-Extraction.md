@@ -20,7 +20,7 @@ Spectral Contrast deals with the strength of spectral peaks, valleys, and their 
 In musical tuning and harmony, the Tonnetz (German: tone-network) is a conceptual lattice diagram representing tonal space first described by Leonhard Euler in 1739.Various visual representations of the Tonnetz can be used to show traditional harmonic relationships in European classical music. These are useful for identifying tonal harmonies and disharmonies in speech.
 
 # Extraction of Features
-In `emotion-detection-system\external_programs\utils.py you will find the feature extraction method `extract_features`. This function accepts two arguments:
+In `emotion-detection-system\external_programs\utils.py` you will find the feature extraction method `extract_features`. This function accepts two arguments:
 
 1. A path to the .wav file to be classified
 2. A list of the feature types and whether they should be extracted
