@@ -1,10 +1,10 @@
 # Training the Classification Model
 
-It is already trained, you can use `classify.py` classify a .wav file stored in: `emotion_detection_system/recordings/recording.wav`
+It is already trained, you can run `external_programs\classify.py` to classify a .wav file stored in: `emotion_detection_system/recordings/recording.wav`. Note that this command must be ran from the root of the project in order to avoid path issues.
 
 You can:
 - Tweak the model parameters ( or the whole model ) in `ser.py`.
-- Add more data to `data` folder in condition that the audio samples have a sample rate of 44100 hz
-- Editing the emotions specified in `utils.py` in `AVAILABLE_EMOTIONS` constant.
+- Add more data to `data` folder in condition that the audio samples have a sample rate of 44100 hz.
+- Edit the emotions specified in `utils.py` in `AVAILABLE_EMOTIONS` constant.
 
-When you modified anything, you can run `ser.py` to retrain the model.
+When you modified anything, you can train the model with new data / new parameters by running `python external_programs\ser.py`
