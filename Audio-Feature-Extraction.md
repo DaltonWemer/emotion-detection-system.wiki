@@ -21,9 +21,11 @@ In musical tuning and harmony, the Tonnetz (German: tone-network) is a conceptua
 
 # Extraction of Features
 In `emotion-detection-system\external_programs\utils.py you will find the feature extraction method `extract_features`. This function accepts two arguments:
+
 1. A path to the .wav file to be classified
 2. A list of the feature types and whether they should be extracted
-Extracted features are returned as a Numpy hstack (horizontally stacked sequence of arrays)
+
+Extracted features are then returned as a Numpy hstack (horizontally stacked sequence of arrays).
 
 # References: 
 ### Chroma feature: https://en.wikipedia.org/wiki/Chroma_feature
