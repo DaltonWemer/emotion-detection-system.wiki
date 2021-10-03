@@ -15,7 +15,7 @@ meaning we would have 3,000 audio samples.
 # Directory and Dataset Organization
 
 The dataset is being hosted on Google Drive, and it can be accessed through the following URL:
-https://drive.google.com/drive/u/2/folders/14kRNkbuo_Ky7kZ0emC6I59-kNrrGvzof
+https://drive.google.com/drive/folders/14kRNkbuo_Ky7kZ0emC6I59-kNrrGvzof?usp=sharing
 All of the samples have been organized into folders that correspond to all six team members. Each sample
 follows a strict naming convention such that it can be easily parsed for automated training in Python. The
 naming convention is <command number>-<emotion>-<member name>. The command number signifies
