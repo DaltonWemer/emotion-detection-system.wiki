@@ -1,15 +1,10 @@
 # Using The GUI
 
+![GUI](https://i.imgur.com/y5QoPpQ.png)
 
-![GUI](https://lh5.googleusercontent.com/obZNY7sJDA9pw6yyhIdXZpC5krxHPr6gsnhVeQND5ZSBaRBY6g-4rbG-WL4x_rbsMjqfLuxWb3p-xhtCeAAC=w2559-h1329-rw)
+1. Press 'Record' Button
 
-
-// this all needs to be changed
-
-1. Press __LAUNCH PROGRAM___ button
-
-   this will launch a python application with a loop inside,
-   that is waiting for data to be send from js
+>   This will start the application recording. An animation will appear and sound will play indicating that recording has started. At any point pressing >the record button again will end the recording. Additionally the recording process will stop itself after 10 seconds. Emotion classification will >immediately begin once the recording has stopped.
 
 2. Press __INTERACT WITH PROGRAM__ button
 
