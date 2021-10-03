@@ -13,7 +13,7 @@ The figure below is a high-level, generic diagram of how audio data and classifi
 between different components of the EDR system. This documentation will focus solely on the audio
 processing component, which is highlighted in green.
 
-![Audio Processing Flow Chart](https://lh6.googleusercontent.com/cNK-3aI29-eN2jpNQpb7nnxKMo4gtkqY0ObNFzbng78FQYqNaZ8n44WcPlSO8abNCefsHfhtw9Ms6bOkU6j5=w2559-h1329)
+![Audio Processing Flow Chart](https://i.imgur.com/zqZV4WM.jpg)
 
 # Audio Submission
 The audio processing unit can accept the path to a .wav file (the .wav file must have a sample rate of
