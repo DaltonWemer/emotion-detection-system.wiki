@@ -4,7 +4,7 @@
 
 Specific documentation for each aspect of the application can be found via the links in the sidebar to the right.
 
-This project contains a simple electron GUI that allows the user to record .wav files. After they are recorded the emotion in them is classified. The Electron shell contains all the interface and recording features. When the Electron shell finishes recording, it immediatly calls a Python script against the .wav file. This Python scripts extracts features from the audio then classifies the emotion using an artificial nueral net.
+This project contains a simple electron GUI that allows the user to record .wav files. After they are recorded the emotion in them is classified. The Electron shell contains all the interface and recording features. When the Electron shell finishes recording, it immediately calls a Python script against the .wav file. This Python scripts extracts features from the audio then classifies the emotion using an artificial neural net.
 
 ```text
 electron
