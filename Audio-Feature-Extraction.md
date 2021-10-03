@@ -26,10 +26,3 @@ In `emotion-detection-system\external_programs\utils.py` you will find the featu
 2. A list of the feature types and whether they should be extracted
 
 Extracted features are then returned as a Numpy hstack (horizontally stacked sequence of arrays).
-
-# References: 
-### Chroma feature: https://en.wikipedia.org/wiki/Chroma_feature
-### MFCCs: https://en.wikipedia.org/wiki/Mel-frequency_cepstrum
-### Spectral Contrast: https://www.ese.wustl.edu/~nehorai/paper/specom03.pdf
-### Tonnetz: https://en.wikipedia.org/wiki/Tonnetz
-### Librosa feature extraction documentation: https://librosa.org/doc/main/feature.html
