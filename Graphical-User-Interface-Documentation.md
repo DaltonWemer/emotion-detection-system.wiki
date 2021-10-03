@@ -1,6 +1,6 @@
 # Using The GUI
 
-![GUI](https://i.imgur.com/y5QoPpQ.png)
+![GUI](https://i.imgur.com/LME33OT.png)
 
 1. Press 'Record' Button
 
