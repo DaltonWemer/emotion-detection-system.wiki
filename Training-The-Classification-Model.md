@@ -7,4 +7,4 @@ You can:
 - Add more data to `data` folder in condition that the audio samples have a sample rate of 44100 hz.
 - Edit the emotions specified in `utils.py` in `AVAILABLE_EMOTIONS` constant.
 
-When you modified anything, you can train the model with new data / new parameters by running `python external_programs\ser.py`
+When you modified anything, you can train the model with new data / new parameters by running `python ser.py` from within the `emotion-detection-system\external_programs` directory.
