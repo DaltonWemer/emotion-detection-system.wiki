@@ -1,27 +1,3 @@
-# Python Emotion Detection and Recognition System With Electron GUI
-
-This project contains a simple electron GUI that allows the user to record .wav files. After they are recorded the emotion in them is classified. The Electron shell contains all the interface and recording features. When the Electron shell finishes recording, it immediatly calls a Python script against the .wav file. This Python scripts extracts features from the audio then classifies the emotion using an artificial nueral net.
-
-## How does it work ( simple representation )
-
-```text
-electron
--------->|---------------|   executes 
-         |   electron    |-------------> |-------------------|
-         | html, css, js |               | python program    |
-         |   --------    | >|.wav file|> | --------------    |
-         |  > records    |               |  extracts         |
-         |  > calls      |               |  features and     |
-         |    python     |   emotion     |  classifies       |
-         |    script     | <------------ |  emotion          |
-         |---------------|               |-------------------|
-```
-
-Essentially no network is being created only one terminal is used when electron is launched and than from 
-within javascript ( electron ) a python program is initiated as a subprocess.
-These two programs than communicate via standart streams.
-
-
 ## Emotion Detection and Recognition System Installation Guide
 
 1. To download and install [electron](https://electron.atom.io) ( OS X or Linux ) you have to download it from [npm-electron](https://www.npmjs.com/package/electron) using :
