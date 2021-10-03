@@ -16,16 +16,16 @@ MFCs are a representation of the short-term power spectrum of a sound, based on 
 ## Spectral Contrast Feature
 Spectral Contrast deals with the strength of spectral peaks, valleys, and their difference separately in each sub-band, and represents the relative spectral characteristics. Octave-based Spectral Contrast feature has a better discrimination among different speakers than MFCC.
 
-##Tonnetz Feature
+## Tonnetz Feature
 In musical tuning and harmony, the Tonnetz (German: tone-network) is a conceptual lattice diagram representing tonal space first described by Leonhard Euler in 1739.Various visual representations of the Tonnetz can be used to show traditional harmonic relationships in European classical music. These are useful for identifying tonal harmonies and disharmonies in speech.
 
-#Extraction of Features
+# Extraction of Features
 In `emotion-detection-system\external_programs\utils.py you will find the feature extraction method `extract_features`. This function accepts two arguments:
 1. A path to the .wav file to be classified
 2. A list of the feature types and whether they should be extracted
 Extracted features are returned as a Numpy hstack (horizontally stacked sequence of arrays)
 
-#References: 
+# References: 
 ### Chroma feature: https://en.wikipedia.org/wiki/Chroma_feature
 ### MFCCs: https://en.wikipedia.org/wiki/Mel-frequency_cepstrum
 ### Spectral Contrast: https://www.ese.wustl.edu/~nehorai/paper/specom03.pdf
