@@ -1,6 +1,6 @@
 Audio Feature Extraction
 US.6 T-02, T-03, T-04, T-05, T-06 
-Subject: Audio Processing Documentation 
+Subject: Audio Feature Extraction Documentation 
 Wednesday, September 29th, 2021
 
 # Introduction
