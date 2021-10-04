@@ -15,6 +15,21 @@ processing component, which is highlighted in green.
 
 ![Audio Processing Flow Chart](https://i.imgur.com/zqZV4WM.jpg)
 
+# Extraction of Features
+In `emotion-detection-system\external_programs\utils.py` you will find several preprocessing methods.
+
+### highPassFilterStage
+Uses scipy's butterworth filter to highpass frequencies
+
+### denoiseStage
+Uses denoise library to denoise the signal
+
+### trimStage
+Uses librosa to cut off silent sections before and after the voice command
+
+### processPreloadedAudio
+This method is responsible for consecutively calling the three methods listed above
+
 # Audio Submission
 The audio processing unit can accept the path to a .wav file (the .wav file must have a sample rate of
 44,100hz with 16-bit PCM encoding) or floating-point time series of an audio signal, which is held in an
