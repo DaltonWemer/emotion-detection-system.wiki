@@ -1,6 +1,6 @@
-# ###Introduction
+### Introduction
 As an extended feature of the Emotion Detection System, the option to select which system microphone to use will allow for quality of life for the user and help with debugging. Being able to chose which mic to use for the cases of in case there are any issues with the current mic, or if a new mic is added to the computer after the program is started.
-###HTML added
+### HTML added
 In home.html there is a new empty select in the div with the class "row toolbar." This empty select has the id "microphone-select." This select is attached to an anchor holding the image of a microphone button.
-###JavaScript Added
+### JavaScript Added
 The empty select is populated with options with inner html dependent on the microphones currently attached the system. The options are added once the window is fully loaded. The microphones are selected through the navigator.mediaDevices.enumerateDevices() function. This function returns a promise with all of the media devices (microphones and cameras) attatched to the system. By using logic to find device.kind to select only microphones and using device.label to find the name of the microphone we are then ready to use DOM manipulation to populate the empty select "microphone-select."
