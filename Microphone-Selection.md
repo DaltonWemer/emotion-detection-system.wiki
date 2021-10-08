@@ -1,4 +1,4 @@
-###Introduction
+# ###Introduction
 As an extended feature of the Emotion Detection System, the option to select which system microphone to use will allow for quality of life for the user and help with debugging. Being able to chose which mic to use for the cases of in case there are any issues with the current mic, or if a new mic is added to the computer after the program is started.
 ###HTML added
 In home.html there is a new empty select in the div with the class "row toolbar." This empty select has the id "microphone-select." This select is attached to an anchor holding the image of a microphone button.
